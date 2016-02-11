@@ -1,1 +1,1 @@
-Welcome to the NextEP wiki!
+Welcome to the Go EP wiki!
